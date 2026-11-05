@@ -1,0 +1,126 @@
+﻿namespace StringCompapre;
+    partial class Form1
+    {
+        /// <summary>
+        ///  Required designer variable.
+        /// </summary>
+        private System.ComponentModel.IContainer components = null;
+        private Label lblString1;
+        private Label lblString2;
+        private TextBox txtString1;
+        private TextBox txtString2;
+        private Button btnCompare;
+        private Button btnExit;
+
+        /// <summary>
+        ///  Clean up any resources being used.
+        /// </summary>
+        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+    #region Windows Form Designer generated code
+
+    /// <summary>
+    ///  Required method for Designer support - do not modify
+    ///  the contents of this method with the code editor.
+    /// </summary>
+    private void InitializeComponent()
+    {
+        lblString1 = new Label();
+        lblString2 = new Label();
+        txtString1 = new TextBox();
+        txtString2 = new TextBox();
+        btnCompare = new Button();
+        btnExit = new Button();
+        SuspendLayout();
+        // 
+        // lblString1
+        // 
+        lblString1.AutoSize = true;
+        lblString1.Location = new Point(71, 51);
+        lblString1.Margin = new Padding(5, 0, 5, 0);
+        lblString1.Name = "lblString1";
+        lblString1.Size = new Size(56, 23);
+        lblString1.TabIndex = 0;
+        lblString1.Text = "字串1";
+        // 
+        // lblString2
+        // 
+        lblString2.AutoSize = true;
+        lblString2.Location = new Point(71, 103);
+        lblString2.Margin = new Padding(5, 0, 5, 0);
+        lblString2.Name = "lblString2";
+        lblString2.Size = new Size(56, 23);
+        lblString2.TabIndex = 1;
+        lblString2.Text = "字串2";
+        // 
+        // txtString1
+        // 
+        txtString1.Location = new Point(173, 46);
+        txtString1.Margin = new Padding(5, 4, 5, 4);
+        txtString1.Name = "txtString1";
+        txtString1.Size = new Size(343, 30);
+        txtString1.TabIndex = 2;
+        txtString1.TextChanged += txtString1_TextChanged;
+        // 
+        // txtString2
+        // 
+        txtString2.Location = new Point(173, 98);
+        txtString2.Margin = new Padding(5, 4, 5, 4);
+        txtString2.Name = "txtString2";
+        txtString2.Size = new Size(343, 30);
+        txtString2.TabIndex = 3;
+        // 
+        // btnCompare
+        // 
+        btnCompare.Location = new Point(173, 160);
+        btnCompare.Margin = new Padding(5, 4, 5, 4);
+        btnCompare.Name = "btnCompare";
+        btnCompare.Size = new Size(141, 39);
+        btnCompare.TabIndex = 4;
+        btnCompare.Text = "比較";
+        btnCompare.UseVisualStyleBackColor = true;
+        btnCompare.Click += btnCompare_Click;
+        // 
+        // btnExit
+        // 
+        btnExit.Location = new Point(377, 160);
+        btnExit.Margin = new Padding(5, 4, 5, 4);
+        btnExit.Name = "btnExit";
+        btnExit.Size = new Size(141, 39);
+        btnExit.TabIndex = 5;
+        btnExit.Text = "離開";
+        btnExit.UseVisualStyleBackColor = true;
+        btnExit.Click += btnExit_Click;
+        // 
+        // Form1
+        // 
+        AcceptButton = btnCompare;
+        AutoScaleDimensions = new SizeF(11F, 23F);
+        AutoScaleMode = AutoScaleMode.Font;
+        ClientSize = new Size(597, 248);
+        Controls.Add(btnExit);
+        Controls.Add(btnCompare);
+        Controls.Add(txtString2);
+        Controls.Add(txtString1);
+        Controls.Add(lblString2);
+        Controls.Add(lblString1);
+        FormBorderStyle = FormBorderStyle.FixedSingle;
+        Margin = new Padding(5, 4, 5, 4);
+        MaximizeBox = false;
+        Name = "Form1";
+        StartPosition = FormStartPosition.CenterScreen;
+        Text = "字串比較";
+        ResumeLayout(false);
+        PerformLayout();
+    }
+
+    #endregion
+}

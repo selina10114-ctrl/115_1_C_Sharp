@@ -1,0 +1,17 @@
+C:\Users\m303\Documents\GitHub\115_1_C_Sharp\115_11_05\StringCompapre\StringCompapre\obj\Debug\net8.0-windows\StringCompapre.Form1.resources
+C:\Users\m303\Documents\GitHub\115_1_C_Sharp\115_11_05\StringCompapre\StringCompapre\obj\Debug\net8.0-windows\StringCompapre.csproj.GenerateResource.cache
+C:\Users\m303\Documents\GitHub\115_1_C_Sharp\115_11_05\StringCompapre\StringCompapre\obj\Debug\net8.0-windows\StringCompapre.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\m303\Documents\GitHub\115_1_C_Sharp\115_11_05\StringCompapre\StringCompapre\obj\Debug\net8.0-windows\StringCompapre.AssemblyInfoInputs.cache
+C:\Users\m303\Documents\GitHub\115_1_C_Sharp\115_11_05\StringCompapre\StringCompapre\obj\Debug\net8.0-windows\StringCompapre.AssemblyInfo.cs
+C:\Users\m303\Documents\GitHub\115_1_C_Sharp\115_11_05\StringCompapre\StringCompapre\obj\Debug\net8.0-windows\StringCompapre.csproj.CoreCompileInputs.cache
+C:\Users\m303\Documents\GitHub\115_1_C_Sharp\115_11_05\StringCompapre\StringCompapre\obj\Debug\net8.0-windows\StringCompapre.sourcelink.json
+C:\Users\m303\Documents\GitHub\115_1_C_Sharp\115_11_05\StringCompapre\StringCompapre\bin\Debug\net8.0-windows\StringCompapre.exe
+C:\Users\m303\Documents\GitHub\115_1_C_Sharp\115_11_05\StringCompapre\StringCompapre\bin\Debug\net8.0-windows\StringCompapre.deps.json
+C:\Users\m303\Documents\GitHub\115_1_C_Sharp\115_11_05\StringCompapre\StringCompapre\bin\Debug\net8.0-windows\StringCompapre.runtimeconfig.json
+C:\Users\m303\Documents\GitHub\115_1_C_Sharp\115_11_05\StringCompapre\StringCompapre\bin\Debug\net8.0-windows\StringCompapre.dll
+C:\Users\m303\Documents\GitHub\115_1_C_Sharp\115_11_05\StringCompapre\StringCompapre\bin\Debug\net8.0-windows\StringCompapre.pdb
+C:\Users\m303\Documents\GitHub\115_1_C_Sharp\115_11_05\StringCompapre\StringCompapre\obj\Debug\net8.0-windows\StringCompapre.dll
+C:\Users\m303\Documents\GitHub\115_1_C_Sharp\115_11_05\StringCompapre\StringCompapre\obj\Debug\net8.0-windows\refint\StringCompapre.dll
+C:\Users\m303\Documents\GitHub\115_1_C_Sharp\115_11_05\StringCompapre\StringCompapre\obj\Debug\net8.0-windows\StringCompapre.pdb
+C:\Users\m303\Documents\GitHub\115_1_C_Sharp\115_11_05\StringCompapre\StringCompapre\obj\Debug\net8.0-windows\StringCompapre.genruntimeconfig.cache
+C:\Users\m303\Documents\GitHub\115_1_C_Sharp\115_11_05\StringCompapre\StringCompapre\obj\Debug\net8.0-windows\ref\StringCompapre.dll

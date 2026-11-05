@@ -1,0 +1,120 @@
+﻿namespace StringCompapre
+namespace StringCompapre {
+    partial class Form1
+    {
+        /// <summary>
+        ///  Required designer variable.
+        /// </summary>
+        private System.ComponentModel.IContainer components = null;
+        private Label lblString1;
+        private Label lblString2;
+        private TextBox txtString1;
+        private TextBox txtString2;
+        private Button btnCompare;
+        private Button btnExit;
+
+        /// <summary>
+        ///  Clean up any resources being used.
+        /// </summary>
+        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        #region Windows Form Designer generated code
+
+        /// <summary>
+        ///  Required method for Designer support - do not modify
+        ///  the contents of this method with the code editor.
+        /// </summary>
+        private void InitializeComponent()
+        {
+            this.lblString1 = new Label();
+            this.lblString2 = new Label();
+            this.txtString1 = new TextBox();
+            this.txtString2 = new TextBox();
+            this.btnCompare = new Button();
+            this.btnExit = new Button();
+            this.SuspendLayout();
+            // 
+            // lblString1
+            // 
+            this.lblString1.AutoSize = true;
+            this.lblString1.Location = new Point(45, 42);
+            this.lblString1.Name = "lblString1";
+            this.lblString1.Size = new Size(45, 19);
+            this.lblString1.TabIndex = 0;
+            this.lblString1.Text = "字串1";
+            // 
+            // lblString2
+            // 
+            this.lblString2.AutoSize = true;
+            this.lblString2.Location = new Point(45, 85);
+            this.lblString2.Name = "lblString2";
+            this.lblString2.Size = new Size(45, 19);
+            this.lblString2.TabIndex = 1;
+            this.lblString2.Text = "字串2";
+            // 
+            // txtString1
+            // 
+            this.txtString1.Location = new Point(110, 38);
+            this.txtString1.Name = "txtString1";
+            this.txtString1.Size = new Size(220, 27);
+            this.txtString1.TabIndex = 2;
+            // 
+            // txtString2
+            // 
+            this.txtString2.Location = new Point(110, 81);
+            this.txtString2.Name = "txtString2";
+            this.txtString2.Size = new Size(220, 27);
+            this.txtString2.TabIndex = 3;
+            // 
+            // btnCompare
+            // 
+            this.btnCompare.Location = new Point(110, 132);
+            this.btnCompare.Name = "btnCompare";
+            this.btnCompare.Size = new Size(90, 32);
+            this.btnCompare.TabIndex = 4;
+            this.btnCompare.Text = "比較";
+            this.btnCompare.UseVisualStyleBackColor = true;
+            this.btnCompare.Click += new EventHandler(this.btnCompare_Click);
+            // 
+            // btnExit
+            // 
+            this.btnExit.Location = new Point(240, 132);
+            this.btnExit.Name = "btnExit";
+            this.btnExit.Size = new Size(90, 32);
+            this.btnExit.TabIndex = 5;
+            this.btnExit.Text = "離開";
+            this.btnExit.UseVisualStyleBackColor = true;
+            this.btnExit.Click += new EventHandler(this.btnExit_Click);
+            // 
+            // Form1
+            // 
+            this.AcceptButton = this.btnCompare;
+            this.AutoScaleDimensions = new SizeF(7F, 19F);
+            this.AutoScaleMode = AutoScaleMode.Font;
+            this.ClientSize = new Size(380, 205);
+            this.Controls.Add(this.btnExit);
+            this.Controls.Add(this.btnCompare);
+            this.Controls.Add(this.txtString2);
+            this.Controls.Add(this.txtString1);
+            this.Controls.Add(this.lblString2);
+            this.Controls.Add(this.lblString1);
+            this.FormBorderStyle = FormBorderStyle.FixedSingle;
+            this.MaximizeBox = false;
+            this.Name = "Form1";
+            this.StartPosition = FormStartPosition.CenterScreen;
+            this.Text = "字串比較";
+            this.ResumeLayout(false);
+            this.PerformLayout();
+        }
+
+        #endregion
+    }
+}
