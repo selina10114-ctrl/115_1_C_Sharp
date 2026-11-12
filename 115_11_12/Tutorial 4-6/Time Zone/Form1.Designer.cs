@@ -40,7 +40,7 @@
             // 
             this.promptLabel.AutoSize = true;
             this.promptLabel.Font = new System.Drawing.Font("Microsoft JhengHei UI", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(136)));
-            this.promptLabel.Location = new System.Drawing.Point(39, 34);
+            this.promptLabel.Location = new System.Drawing.Point(39, 22);
             this.promptLabel.Name = "promptLabel";
             this.promptLabel.Size = new System.Drawing.Size(632, 46);
             this.promptLabel.TabIndex = 0;
@@ -108,7 +108,7 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(21F, 46F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(722, 510);
+            this.ClientSize = new System.Drawing.Size(700, 521);
             this.Controls.Add(this.exitButton);
             this.Controls.Add(this.okButton);
             this.Controls.Add(this.timeZoneLabel);
