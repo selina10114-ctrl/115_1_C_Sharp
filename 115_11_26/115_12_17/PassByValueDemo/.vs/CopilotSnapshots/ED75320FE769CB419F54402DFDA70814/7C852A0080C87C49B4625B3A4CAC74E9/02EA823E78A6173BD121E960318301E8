@@ -1,0 +1,118 @@
+﻿namespace PassByValueDemo
+{
+    partial class Form1
+    {
+        private System.Windows.Forms.Label labelOriginalValue;
+        private System.Windows.Forms.TextBox textOriginalValue;
+        private System.Windows.Forms.Label labelChangedValue;
+        private System.Windows.Forms.Label labelChangedValueResult;
+        private System.Windows.Forms.Button buttonStart;
+
+        /// <summary>
+        /// 設計工具所需的變數。
+        /// </summary>
+        private System.ComponentModel.IContainer components = null;
+
+        /// <summary>
+        /// 清除任何使用中的資源。
+        /// </summary>
+        /// <param name="disposing">如果應該處置受控資源則為 true，否則為 false。</param>
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        #region Windows Form 設計工具產生的程式碼
+
+        /// <summary>
+        /// 此為設計工具支援所需的方法 - 請勿使用程式碼編輯器修改
+        /// 這個方法的內容。
+        /// </summary>
+        private void InitializeComponent()
+        {
+            this.labelOriginalValue = new System.Windows.Forms.Label();
+            this.textOriginalValue = new System.Windows.Forms.TextBox();
+            this.labelChangedValue = new System.Windows.Forms.Label();
+            this.labelChangedValueResult = new System.Windows.Forms.Label();
+            this.buttonStart = new System.Windows.Forms.Button();
+            this.SuspendLayout();
+            // 
+            // lblOriginalValue
+            // 
+            this.labelOriginalValue.AutoSize = true;
+            this.labelOriginalValue.Font = new System.Drawing.Font("微軟正黑體", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(136)));
+            this.labelOriginalValue.Location = new System.Drawing.Point(40, 68);
+            this.labelOriginalValue.Name = "labelOriginalValue";
+            this.labelOriginalValue.Size = new System.Drawing.Size(200, 45);
+            this.labelOriginalValue.TabIndex = 1;
+            this.labelOriginalValue.Text = "原本的值：";
+            // 
+            // textOriginalValue
+            // 
+            this.textOriginalValue.Font = new System.Drawing.Font("微軟正黑體", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(136)));
+            this.textOriginalValue.Location = new System.Drawing.Point(255, 68);
+            this.textOriginalValue.Margin = new System.Windows.Forms.Padding(3, 3, 3, 20);
+            this.textOriginalValue.Name = "textOriginalValue";
+            this.textOriginalValue.Size = new System.Drawing.Size(303, 55);
+            this.textOriginalValue.TabIndex = 2;
+            // 
+            // lblModifiedValueCaption
+            // 
+            this.labelChangedValue.AutoSize = true;
+            this.labelChangedValue.Font = new System.Drawing.Font("微軟正黑體", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(136)));
+            this.labelChangedValue.Location = new System.Drawing.Point(40, 158);
+            this.labelChangedValue.Name = "labelChangedValue";
+            this.labelChangedValue.Size = new System.Drawing.Size(272, 45);
+            this.labelChangedValue.TabIndex = 3;
+            this.labelChangedValue.Text = "修改過後的值：";
+            // 
+            // lblModifiedValue
+            // 
+            this.labelChangedValueResult.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.labelChangedValueResult.Font = new System.Drawing.Font("微軟正黑體", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(136)));
+            this.labelChangedValueResult.Location = new System.Drawing.Point(370, 161);
+            this.labelChangedValueResult.Name = "labelChangedValueResult";
+            this.labelChangedValueResult.Padding = new System.Windows.Forms.Padding(8, 2, 8, 2);
+            this.labelChangedValueResult.Size = new System.Drawing.Size(188, 42);
+            this.labelChangedValueResult.TabIndex = 4;
+            this.labelChangedValueResult.Text = "尚未修改";
+            this.labelChangedValueResult.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            // 
+            // btnStart
+            // 
+            this.buttonStart.Font = new System.Drawing.Font("微軟正黑體", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(136)));
+            this.buttonStart.Location = new System.Drawing.Point(255, 297);
+            this.buttonStart.Name = "buttonStart";
+            this.buttonStart.Size = new System.Drawing.Size(150, 55);
+            this.buttonStart.TabIndex = 5;
+            this.buttonStart.Text = "開始";
+            this.buttonStart.UseVisualStyleBackColor = true;
+            this.buttonStart.Click += new System.EventHandler(this.buttonStart_Click);
+            // 
+            // Form1
+            // 
+            this.AutoScaleDimensions = new System.Drawing.SizeF(21F, 45F);
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.ClientSize = new System.Drawing.Size(683, 390);
+            this.Controls.Add(this.buttonStart);
+            this.Controls.Add(this.labelChangedValueResult);
+            this.Controls.Add(this.labelChangedValue);
+            this.Controls.Add(this.textOriginalValue);
+            this.Controls.Add(this.labelOriginalValue);
+            this.Font = new System.Drawing.Font("微軟正黑體", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(136)));
+            this.Name = "Form1";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
+            this.Text = "傳值示範";
+            this.ResumeLayout(false);
+            this.PerformLayout();
+
+        }
+
+        #endregion
+    }
+}
+
